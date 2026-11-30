@@ -10965,7 +10965,6 @@
             this.lbl629,
             this.lbl630,
             this.lbl631,
-            this.lbl632,
             this.lbl633,
             this.chk634,
             this.lbl635,
@@ -11007,7 +11006,8 @@
             this.lbl671,
             this.lbl672,
             this.lbl673,
-            this.lbl674});
+            this.lbl674,
+            this.lbl632});
             this.dd16.HeightF = 1044.52F;
             this.dd16.Name = "dd16";
             this.dd16.PageBreak = DevExpress.XtraReports.UI.PageBreak.BeforeBand;
