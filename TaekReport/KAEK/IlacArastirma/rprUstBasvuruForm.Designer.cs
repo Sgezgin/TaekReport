@@ -403,6 +403,7 @@
             // 
             // xrTableCell13
             // 
+            this.xrTableCell13.AllowMarkupText = true;
             this.xrTableCell13.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICI]")});
             this.xrTableCell13.Font = new System.Drawing.Font("Arial", 9.75F);
