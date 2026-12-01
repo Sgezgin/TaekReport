@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Drawing;
 using DevExpress.XtraReports.UI;
+using TaekReport.KAEK.Models;
 using TaekReport.KAEK.Models.RaporModel;
 
 namespace TaekReport.KAEK.InVitro
@@ -260,6 +261,99 @@ namespace TaekReport.KAEK.InVitro
             {
                 clearUnless(lbl, d => d.InVitroFormu?.YASALTEMSILCIVARMI == 1);
             }
+
+            // 6.1 Belgeler: Tarih ve Versiyon numaralarını her belge için alt alta satır olarak doldur
+            BindDocRows(dr774, dc774, dl776, dl778, d => d?.ArastirmaProtokolFormu != null ? new List<DOSYABILGILERI> { d.ArastirmaProtokolFormu } : null);
+            BindDocRows(dr784, dc784, dl786, dl788, d => d?.listBGOF);
+            BindDocRows(dr791, dc791, dl793, dl795, d => d?.listOlguRaporFormu);
+            BindDocRows(dr800, dc800, dl802, dl804, d => d?.listArastirmaciBrosuru);
+        }
+
+        private void BindDocRows(
+            XRTableRow row,
+            XRTableCell cell,
+            XRLabel lblTarihVal,
+            XRLabel lblVersiyonVal,
+            Func<InVitroBasvuruFormu, List<DOSYABILGILERI>> listSelector)
+        {
+            if (cell == null) return;
+
+            cell.CanGrow = true;
+            if (lblTarihVal != null)
+                lblTarihVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            if (lblVersiyonVal != null)
+                lblVersiyonVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+
+            cell.BeforePrint += (s, e) =>
+            {
+                for (int idx = cell.Controls.Count - 1; idx >= 0; idx--)
+                {
+                    if (cell.Controls[idx].Tag as string == "dynDocRow")
+                    {
+                        cell.Controls.RemoveAt(idx);
+                    }
+                }
+
+                var items = listSelector(GetCurrentFormData());
+                if (items == null || items.Count == 0)
+                {
+                    if (lblTarihVal != null) lblTarihVal.Text = string.Empty;
+                    if (lblVersiyonVal != null) lblVersiyonVal.Text = string.Empty;
+                    if (row != null) row.HeightF = 24F;
+                    return;
+                }
+
+                if (lblTarihVal != null) lblTarihVal.Text = (items[0]?.TARIH ?? "").Trim();
+                if (lblVersiyonVal != null) lblVersiyonVal.Text = (items[0]?.VERSION ?? "").Trim();
+
+                for (int i = 1; i < items.Count; i++)
+                {
+                    float y = 3F + (i * 24F);
+                    var doc = items[i];
+
+                    cell.Controls.AddRange(new XRControl[]
+                    {
+                        CreateDocRowLabel("Tarih:", 4F, y, 40F, false),
+                        CreateDocRowLabel((doc?.TARIH ?? "").Trim(), 48F, y, 95F, true),
+                        CreateDocRowLabel("Versiyon numarası:", 156F, y, 130F, false),
+                        CreateDocRowLabel((doc?.VERSION ?? "").Trim(), 290F, y, 95F, true)
+                    });
+                }
+
+                if (row != null)
+                {
+                    row.HeightF = Math.Max(24F, (items.Count * 24F) + 4F);
+                }
+            };
+        }
+
+        private static XRLabel CreateDocRowLabel(string text, float x, float y, float width, bool boxed)
+        {
+            var lbl = new XRLabel
+            {
+                Tag = "dynDocRow",
+                Text = text,
+                CanGrow = false,
+                Font = new System.Drawing.Font("Calibri", 10F),
+                LocationFloat = new DevExpress.Utils.PointFloat(x, y),
+                SizeF = new System.Drawing.SizeF(width, 18F),
+                TextAlignment = boxed
+                    ? DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+                    : DevExpress.XtraPrinting.TextAlignment.MiddleLeft
+            };
+
+            if (boxed)
+            {
+                lbl.Borders = DevExpress.XtraPrinting.BorderSide.All;
+                lbl.BorderWidth = 1.5F;
+                lbl.BorderColor = System.Drawing.Color.Black;
+            }
+            else
+            {
+                lbl.Borders = DevExpress.XtraPrinting.BorderSide.None;
+            }
+
+            return lbl;
         }
     }
 }
