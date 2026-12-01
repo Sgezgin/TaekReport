@@ -349,6 +349,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.lbl312 = new DevExpress.XtraReports.UI.XRLabel();
             this.DetailReport8 = new DevExpress.XtraReports.UI.DetailReportBand();
             this.dd8 = new DevExpress.XtraReports.UI.DetailBand();
+            this.lbl273 = new DevExpress.XtraReports.UI.XRLabel();
             this.lbl313 = new DevExpress.XtraReports.UI.XRLabel();
             this.lbl314 = new DevExpress.XtraReports.UI.XRLabel();
             this.lbl315 = new DevExpress.XtraReports.UI.XRLabel();
@@ -1011,7 +1012,6 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.DetailReport24 = new DevExpress.XtraReports.UI.DetailReportBand();
             this.dd24 = new DevExpress.XtraReports.UI.DetailBand();
             this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
-            this.lbl273 = new DevExpress.XtraReports.UI.XRLabel();
             ((System.ComponentModel.ISupportInitialize)(this.tblTeam)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tblDocs)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
@@ -5787,6 +5787,23 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.dd8.HeightF = 1022.195F;
             this.dd8.Name = "dd8";
             this.dd8.PageBreak = DevExpress.XtraReports.UI.PageBreak.BeforeBand;
+            // 
+            // lbl273
+            // 
+            this.lbl273.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
+            this.lbl273.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
+            | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.lbl273.BorderWidth = 1F;
+            this.lbl273.CanGrow = false;
+            this.lbl273.Font = new System.Drawing.Font("Calibri", 10F);
+            this.lbl273.LocationFloat = new DevExpress.Utils.PointFloat(97.99007F, 376.89F);
+            this.lbl273.Multiline = true;
+            this.lbl273.Name = "lbl273";
+            this.lbl273.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100F);
+            this.lbl273.SizeF = new System.Drawing.SizeF(634.2499F, 120F);
+            this.lbl273.StylePriority.UsePadding = false;
+            this.lbl273.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             // 
             // lbl313
             // 
@@ -15255,23 +15272,6 @@ namespace TaekReport.KAEK.TibbiCihaz
             // 
             this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.TibbiCihazBasvuruFormu);
             this.objectDataSource1.Name = "objectDataSource1";
-            // 
-            // lbl273
-            // 
-            this.lbl273.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
-            this.lbl273.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
-            | DevExpress.XtraPrinting.BorderSide.Right) 
-            | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.lbl273.BorderWidth = 1F;
-            this.lbl273.CanGrow = false;
-            this.lbl273.Font = new System.Drawing.Font("Calibri", 10F);
-            this.lbl273.LocationFloat = new DevExpress.Utils.PointFloat(97.99007F, 376.89F);
-            this.lbl273.Multiline = true;
-            this.lbl273.Name = "lbl273";
-            this.lbl273.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 0, 0, 0, 100F);
-            this.lbl273.SizeF = new System.Drawing.SizeF(634.2499F, 120F);
-            this.lbl273.StylePriority.UsePadding = false;
-            this.lbl273.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             // 
             // rprTibbiCihazBasvuruFormuYeni
             // 

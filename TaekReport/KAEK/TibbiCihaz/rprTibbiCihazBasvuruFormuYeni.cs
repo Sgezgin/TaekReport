@@ -258,6 +258,99 @@ namespace TaekReport.KAEK.TibbiCihaz
                     }
                 };
             }
+
+            // 6.1 Belgeler: Tarih ve Versiyon numaralarını her belge için alt alta satır olarak doldur
+            BindDocRows(dr832, dc832, dl834, dl836, d => d?.KLINIKARASTIRMAPLANI != null ? new List<TaekReport.KAEK.Models.DOSYABILGILERI> { d.KLINIKARASTIRMAPLANI } : null);
+            BindDocRows(dr842, dc842, dl844, dl846, d => d?.listBGOF);
+            BindDocRows(dr849, dc849, dl851, dl853, d => d?.listOlguRaporFormu);
+            BindDocRows(dr858, dc858, dl860, dl862, d => d?.listArastirmaciBrosuru);
+        }
+
+        private void BindDocRows(
+            XRTableRow row,
+            XRTableCell cell,
+            XRLabel lblTarihVal,
+            XRLabel lblVersiyonVal,
+            Func<TibbiCihazBasvuruFormu, List<TaekReport.KAEK.Models.DOSYABILGILERI>> listSelector)
+        {
+            if (cell == null) return;
+
+            cell.CanGrow = true;
+            if (lblTarihVal != null)
+                lblTarihVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            if (lblVersiyonVal != null)
+                lblVersiyonVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+
+            cell.BeforePrint += (s, e) =>
+            {
+                for (int idx = cell.Controls.Count - 1; idx >= 0; idx--)
+                {
+                    if (cell.Controls[idx].Tag as string == "dynDocRow")
+                    {
+                        cell.Controls.RemoveAt(idx);
+                    }
+                }
+
+                var items = listSelector(GetCurrentFormData());
+                if (items == null || items.Count == 0)
+                {
+                    if (lblTarihVal != null) lblTarihVal.Text = string.Empty;
+                    if (lblVersiyonVal != null) lblVersiyonVal.Text = string.Empty;
+                    if (row != null) row.HeightF = 24F;
+                    return;
+                }
+
+                if (lblTarihVal != null) lblTarihVal.Text = (items[0]?.TARIH ?? "").Trim();
+                if (lblVersiyonVal != null) lblVersiyonVal.Text = (items[0]?.VERSION ?? "").Trim();
+
+                for (int i = 1; i < items.Count; i++)
+                {
+                    float y = 3F + (i * 24F);
+                    var doc = items[i];
+
+                    cell.Controls.AddRange(new XRControl[]
+                    {
+                        CreateDocRowLabel("Tarih:", 4F, y, 40F, false),
+                        CreateDocRowLabel((doc?.TARIH ?? "").Trim(), 48F, y, 95F, true),
+                        CreateDocRowLabel("Versiyon numarası:", 156F, y, 130F, false),
+                        CreateDocRowLabel((doc?.VERSION ?? "").Trim(), 290F, y, 95F, true)
+                    });
+                }
+
+                if (row != null)
+                {
+                    row.HeightF = Math.Max(24F, (items.Count * 24F) + 4F);
+                }
+            };
+        }
+
+        private static XRLabel CreateDocRowLabel(string text, float x, float y, float width, bool boxed)
+        {
+            var lbl = new XRLabel
+            {
+                Tag = "dynDocRow",
+                Text = text,
+                CanGrow = false,
+                Font = new System.Drawing.Font("Calibri", 10F),
+                LocationFloat = new DevExpress.Utils.PointFloat(x, y),
+                SizeF = new System.Drawing.SizeF(width, 18F),
+                TextAlignment = boxed
+                    ? DevExpress.XtraPrinting.TextAlignment.MiddleCenter
+                    : DevExpress.XtraPrinting.TextAlignment.MiddleLeft
+            };
+
+            if (boxed)
+            {
+                lbl.Borders = DevExpress.XtraPrinting.BorderSide.All;
+                lbl.BorderWidth = 1.5F;
+                lbl.BorderColor = System.Drawing.Color.Black;
+            }
+            else
+            {
+                lbl.Borders = DevExpress.XtraPrinting.BorderSide.None;
+            }
+
+            return lbl;
         }
 
         private void ConfigureKoordinatorSection()

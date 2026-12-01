@@ -8,6 +8,10 @@ namespace TaekReport.KAEK.Models.RaporModel
         public TIBBICIHAZBASVURUFORMU TibbiCihazFormu { get; set; } = new TIBBICIHAZBASVURUFORMU();
         public BASVURUFORMU BASVURUFORMU { get; set; } = new BASVURUFORMU();
         public List<ARASTIRMAEKIBI> listArastirmaEkibi { get; set; } = new List<ARASTIRMAEKIBI>();
+        public List<DOSYABILGILERI> listOlguRaporFormu { get; set; }
+        public List<DOSYABILGILERI> listBGOF { get; set; }
+        public List<DOSYABILGILERI> listArastirmaciBrosuru { get; set; }
+        public DOSYABILGILERI KLINIKARASTIRMAPLANI { get; set; }
 
         // Başvuru Sahibi / İletişim Bilgileri (Kullanıcı Tablosundan)
         public string BasvuruSahibi { get; set; } = "";
