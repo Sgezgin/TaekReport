@@ -11,7 +11,7 @@ namespace TaekReport.KAEK.Models.RaporModel
         public List<DOSYABILGILERI> listOlguRaporFormu { get; set; }
         public List<DOSYABILGILERI> listBGOF { get; set; }
         public List<DOSYABILGILERI> listArastirmaciBrosuru { get; set; }
-        public DOSYABILGILERI ArastirmaProtokolFormu { get; set; }
+        public DOSYABILGILERI KLINIKARASTIRMAPLANI { get; set; }
 
         // Başvuru Sahibi / İletişim Bilgileri (Kullanıcı Tablosundan)
         public string BasvuruSahibi { get; set; } = "";

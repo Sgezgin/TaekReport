@@ -263,7 +263,7 @@ namespace TaekReport.KAEK.InVitro
             }
 
             // 6.1 Belgeler: Tarih ve Versiyon numaralarını her belge için alt alta satır olarak doldur
-            BindDocRows(dr774, dc774, dl776, dl778, d => d?.ArastirmaProtokolFormu != null ? new List<DOSYABILGILERI> { d.ArastirmaProtokolFormu } : null);
+            BindDocRows(dr774, dc774, dl776, dl778, d => d?.KLINIKARASTIRMAPLANI != null ? new List<DOSYABILGILERI> { d.KLINIKARASTIRMAPLANI } : null);
             BindDocRows(dr784, dc784, dl786, dl788, d => d?.listBGOF);
             BindDocRows(dr791, dc791, dl793, dl795, d => d?.listOlguRaporFormu);
             BindDocRows(dr800, dc800, dl802, dl804, d => d?.listArastirmaciBrosuru);
