@@ -147,7 +147,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezNo = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezAd = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezHekim = new DevExpress.XtraReports.UI.XRTableCell();
-            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
             this.DigerBilgiler = new DevExpress.XtraReports.UI.DetailReportBand();
             this.DigerBilgilerDetay = new DevExpress.XtraReports.UI.DetailBand();
             this.xrTableSecDiger = new DevExpress.XtraReports.UI.XRTable();
@@ -319,11 +318,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellImza7Lbl = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellImza7Val = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrTableCell5 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.xrTablePH)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).BeginInit();
@@ -340,6 +339,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this)).BeginInit();
             // 
             // TopMargin
@@ -356,7 +356,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.PageHeader.Controls.AddRange(new DevExpress.XtraReports.UI.XRControl[] {
             this.xrTablePH});
-            this.PageHeader.HeightF = 75F;
+            this.PageHeader.HeightF = 87.40741F;
             this.PageHeader.Name = "PageHeader";
             // 
             // xrTablePH
@@ -365,13 +365,13 @@ namespace TaekReport.KAEK.GozlemselIlac
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
             this.xrTablePH.BorderWidth = 1F;
-            this.xrTablePH.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrTablePH.LocationFloat = new DevExpress.Utils.PointFloat(15.00002F, 0F);
             this.xrTablePH.Name = "xrTablePH";
             this.xrTablePH.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowPH1,
             this.xrRowPH2,
             this.xrRowPH3});
-            this.xrTablePH.SizeF = new System.Drawing.SizeF(802F, 75F);
+            this.xrTablePH.SizeF = new System.Drawing.SizeF(771.8889F, 75F);
             // 
             // xrRowPH1
             // 
@@ -523,11 +523,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecCalisma.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecCalisma.LocationFloat = new DevExpress.Utils.PointFloat(0F, 10F);
+            this.xrTableSecCalisma.LocationFloat = new DevExpress.Utils.PointFloat(15.00002F, 9.99993F);
             this.xrTableSecCalisma.Name = "xrTableSecCalisma";
             this.xrTableSecCalisma.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecCalisma});
-            this.xrTableSecCalisma.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecCalisma.SizeF = new System.Drawing.SizeF(771.8889F, 28F);
             // 
             // xrRowSecCalisma
             // 
@@ -552,7 +552,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableCalisma.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableCalisma.LocationFloat = new DevExpress.Utils.PointFloat(0F, 40F);
+            this.xrTableCalisma.LocationFloat = new DevExpress.Utils.PointFloat(15.00002F, 39.99997F);
             this.xrTableCalisma.Name = "xrTableCalisma";
             this.xrTableCalisma.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowCO_Destekleyici,
@@ -583,7 +583,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowCO_IdariSorumluIletisim,
             this.xrRowCO_MerkezlerHdr,
             this.xrRowCO_MerkezlerCols});
-            this.xrTableCalisma.SizeF = new System.Drawing.SizeF(802F, 850F);
+            this.xrTableCalisma.SizeF = new System.Drawing.SizeF(771.8889F, 849.9999F);
             // 
             // xrRowCO_Destekleyici
             // 
@@ -1683,11 +1683,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableMerkezDetay.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableMerkezDetay.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrTableMerkezDetay.LocationFloat = new DevExpress.Utils.PointFloat(14.99973F, 0F);
             this.xrTableMerkezDetay.Name = "xrTableMerkezDetay";
             this.xrTableMerkezDetay.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowMerkezDetay});
-            this.xrTableMerkezDetay.SizeF = new System.Drawing.SizeF(802F, 25F);
+            this.xrTableMerkezDetay.SizeF = new System.Drawing.SizeF(771.8893F, 25F);
             // 
             // xrRowMerkezDetay
             // 
@@ -1735,11 +1735,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezHekim.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellMerkezHekim.Weight = 0.46D;
             // 
-            // objectDataSource1
-            // 
-            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
-            this.objectDataSource1.Name = "objectDataSource1";
-            // 
             // DigerBilgiler
             // 
             this.DigerBilgiler.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -1752,7 +1747,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.DigerBilgilerDetay.Controls.AddRange(new DevExpress.XtraReports.UI.XRControl[] {
             this.xrTableSecDiger,
             this.xrTableDiger});
-            this.DigerBilgilerDetay.HeightF = 725.6254F;
+            this.DigerBilgilerDetay.HeightF = 727.157F;
             this.DigerBilgilerDetay.Name = "DigerBilgilerDetay";
             // 
             // xrTableSecDiger
@@ -1760,11 +1755,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecDiger.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecDiger.LocationFloat = new DevExpress.Utils.PointFloat(0F, 10F);
+            this.xrTableSecDiger.LocationFloat = new DevExpress.Utils.PointFloat(15.00006F, 9.99993F);
             this.xrTableSecDiger.Name = "xrTableSecDiger";
             this.xrTableSecDiger.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecDiger});
-            this.xrTableSecDiger.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecDiger.SizeF = new System.Drawing.SizeF(771.8889F, 28F);
             // 
             // xrRowSecDiger
             // 
@@ -1789,7 +1784,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableDiger.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableDiger.LocationFloat = new DevExpress.Utils.PointFloat(0F, 40.00003F);
+            this.xrTableDiger.LocationFloat = new DevExpress.Utils.PointFloat(15.00006F, 40.00006F);
             this.xrTableDiger.Name = "xrTableDiger";
             this.xrTableDiger.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowDiger_Hassas,
@@ -1800,7 +1795,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowDiger_Tesis,
             this.xrRowDiger_Gorev,
             this.xrRowDiger_Otorite});
-            this.xrTableDiger.SizeF = new System.Drawing.SizeF(802F, 685.0003F);
+            this.xrTableDiger.SizeF = new System.Drawing.SizeF(771.8889F, 685.0003F);
             // 
             // xrRowDiger_Hassas
             // 
@@ -1823,9 +1818,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Hassas.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Hassas.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Hassas.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Hassas.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 0F);
             this.xrLblDigerTitle_Hassas.Name = "xrLblDigerTitle_Hassas";
-            this.xrLblDigerTitle_Hassas.SizeF = new System.Drawing.SizeF(804F, 25.29166F);
+            this.xrLblDigerTitle_Hassas.SizeF = new System.Drawing.SizeF(771.8888F, 25.29166F);
             this.xrLblDigerTitle_Hassas.Text = "Hassas popülasyon/İncinebilir Grup (Vulnerable subjects)";
             // 
             // xrLblDigerVal_Hassas
@@ -1835,10 +1830,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[HASSASPOPULASYON]")});
             this.xrLblDigerVal_Hassas.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Hassas.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Hassas.LocationFloat = new DevExpress.Utils.PointFloat(0F, 25.29166F);
+            this.xrLblDigerVal_Hassas.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 25.29172F);
             this.xrLblDigerVal_Hassas.Multiline = true;
             this.xrLblDigerVal_Hassas.Name = "xrLblDigerVal_Hassas";
-            this.xrLblDigerVal_Hassas.SizeF = new System.Drawing.SizeF(799.9999F, 38.87501F);
+            this.xrLblDigerVal_Hassas.SizeF = new System.Drawing.SizeF(771.8889F, 38.87502F);
             this.xrLblDigerVal_Hassas.StylePriority.UseBorders = false;
             // 
             // xrRowDiger_Gizlilik
@@ -1862,9 +1857,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Gizlilik.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Gizlilik.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Gizlilik.LocationFloat = new DevExpress.Utils.PointFloat(0F, 3.814697E-05F);
+            this.xrLblDigerTitle_Gizlilik.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 6.103516E-05F);
             this.xrLblDigerTitle_Gizlilik.Name = "xrLblDigerTitle_Gizlilik";
-            this.xrLblDigerTitle_Gizlilik.SizeF = new System.Drawing.SizeF(802F, 28.41666F);
+            this.xrLblDigerTitle_Gizlilik.SizeF = new System.Drawing.SizeF(771.8889F, 28.41666F);
             this.xrLblDigerTitle_Gizlilik.Text = "Gizlilik";
             // 
             // xrLblDigerVal_Gizlilik
@@ -1874,10 +1869,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[GIZLILIK]")});
             this.xrLblDigerVal_Gizlilik.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Gizlilik.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Gizlilik.LocationFloat = new DevExpress.Utils.PointFloat(2.000046F, 28.41673F);
+            this.xrLblDigerVal_Gizlilik.LocationFloat = new DevExpress.Utils.PointFloat(2.000059F, 28.41673F);
             this.xrLblDigerVal_Gizlilik.Multiline = true;
             this.xrLblDigerVal_Gizlilik.Name = "xrLblDigerVal_Gizlilik";
-            this.xrLblDigerVal_Gizlilik.SizeF = new System.Drawing.SizeF(799.9999F, 47.20828F);
+            this.xrLblDigerVal_Gizlilik.SizeF = new System.Drawing.SizeF(769.8889F, 47.20828F);
             this.xrLblDigerVal_Gizlilik.StylePriority.UseBorders = false;
             // 
             // xrRowDiger_Odeme
@@ -1901,9 +1896,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Odeme.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Odeme.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Odeme.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Odeme.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 0F);
             this.xrLblDigerTitle_Odeme.Name = "xrLblDigerTitle_Odeme";
-            this.xrLblDigerTitle_Odeme.SizeF = new System.Drawing.SizeF(802F, 24.25F);
+            this.xrLblDigerTitle_Odeme.SizeF = new System.Drawing.SizeF(771.8888F, 24.24998F);
             this.xrLblDigerTitle_Odeme.Text = "Gönüllülere ödeme";
             // 
             // xrLblDigerVal_Odeme
@@ -1912,10 +1907,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[GONULLULEREODEME]")});
             this.xrLblDigerVal_Odeme.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Odeme.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Odeme.LocationFloat = new DevExpress.Utils.PointFloat(2.000046F, 24.24997F);
+            this.xrLblDigerVal_Odeme.LocationFloat = new DevExpress.Utils.PointFloat(2.000059F, 24.25002F);
             this.xrLblDigerVal_Odeme.Multiline = true;
             this.xrLblDigerVal_Odeme.Name = "xrLblDigerVal_Odeme";
-            this.xrLblDigerVal_Odeme.SizeF = new System.Drawing.SizeF(799.9999F, 51.37508F);
+            this.xrLblDigerVal_Odeme.SizeF = new System.Drawing.SizeF(769.8889F, 51.37506F);
             // 
             // xrRowDiger_Dokuman
             // 
@@ -1938,9 +1933,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Dokuman.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Dokuman.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Dokuman.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Dokuman.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 3.051758E-05F);
             this.xrLblDigerTitle_Dokuman.Name = "xrLblDigerTitle_Dokuman";
-            this.xrLblDigerTitle_Dokuman.SizeF = new System.Drawing.SizeF(802F, 24.25003F);
+            this.xrLblDigerTitle_Dokuman.SizeF = new System.Drawing.SizeF(771.8888F, 24.25003F);
             this.xrLblDigerTitle_Dokuman.Text = "Çalışma / gönüllü dokümanları (additional documentation and recruitment procedure" +
     ")";
             // 
@@ -1950,10 +1945,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[ARASTIRMADOKUMANLARI]")});
             this.xrLblDigerVal_Dokuman.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Dokuman.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Dokuman.LocationFloat = new DevExpress.Utils.PointFloat(0F, 24.25F);
+            this.xrLblDigerVal_Dokuman.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 24.24994F);
             this.xrLblDigerVal_Dokuman.Multiline = true;
             this.xrLblDigerVal_Dokuman.Name = "xrLblDigerVal_Dokuman";
-            this.xrLblDigerVal_Dokuman.SizeF = new System.Drawing.SizeF(802F, 47.74997F);
+            this.xrLblDigerVal_Dokuman.SizeF = new System.Drawing.SizeF(771.8889F, 47.74997F);
             // 
             // xrRowDiger_Izleme
             // 
@@ -1976,9 +1971,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Izleme.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Izleme.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Izleme.LocationFloat = new DevExpress.Utils.PointFloat(0F, 3.051758E-05F);
+            this.xrLblDigerTitle_Izleme.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 0F);
             this.xrLblDigerTitle_Izleme.Name = "xrLblDigerTitle_Izleme";
-            this.xrLblDigerTitle_Izleme.SizeF = new System.Drawing.SizeF(802F, 23.20831F);
+            this.xrLblDigerTitle_Izleme.SizeF = new System.Drawing.SizeF(771.8889F, 23.20831F);
             this.xrLblDigerTitle_Izleme.Text = "Bağımsız veri izleme komitesi";
             // 
             // xrLblDigerVal_Izleme
@@ -1988,10 +1983,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[BAGIMSIZVERIIZLEMEKOMITESI]")});
             this.xrLblDigerVal_Izleme.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Izleme.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Izleme.LocationFloat = new DevExpress.Utils.PointFloat(0F, 23.20834F);
+            this.xrLblDigerVal_Izleme.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 23.20831F);
             this.xrLblDigerVal_Izleme.Multiline = true;
             this.xrLblDigerVal_Izleme.Name = "xrLblDigerVal_Izleme";
-            this.xrLblDigerVal_Izleme.SizeF = new System.Drawing.SizeF(802F, 48.79169F);
+            this.xrLblDigerVal_Izleme.SizeF = new System.Drawing.SizeF(771.8889F, 48.79169F);
             this.xrLblDigerVal_Izleme.StylePriority.UseBorders = false;
             // 
             // xrRowDiger_Tesis
@@ -2015,9 +2010,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Tesis.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Tesis.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Tesis.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Tesis.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 3.051758E-05F);
             this.xrLblDigerTitle_Tesis.Name = "xrLblDigerTitle_Tesis";
-            this.xrLblDigerTitle_Tesis.SizeF = new System.Drawing.SizeF(802F, 24.25003F);
+            this.xrLblDigerTitle_Tesis.SizeF = new System.Drawing.SizeF(771.8889F, 24.25003F);
             this.xrLblDigerTitle_Tesis.Text = "Tesis / laboratuvar";
             // 
             // xrLblDigerVal_Tesis
@@ -2027,10 +2022,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[TESISLABORATUVAR]")});
             this.xrLblDigerVal_Tesis.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Tesis.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Tesis.LocationFloat = new DevExpress.Utils.PointFloat(0F, 24.25003F);
+            this.xrLblDigerVal_Tesis.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 24.25006F);
             this.xrLblDigerVal_Tesis.Multiline = true;
             this.xrLblDigerVal_Tesis.Name = "xrLblDigerVal_Tesis";
-            this.xrLblDigerVal_Tesis.SizeF = new System.Drawing.SizeF(802F, 47.75F);
+            this.xrLblDigerVal_Tesis.SizeF = new System.Drawing.SizeF(771.8889F, 47.75F);
             this.xrLblDigerVal_Tesis.StylePriority.UseBorders = false;
             // 
             // xrRowDiger_Gorev
@@ -2054,9 +2049,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLblDigerTitle_Gorev.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Gorev.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Gorev.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Gorev.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 6.103516E-05F);
             this.xrLblDigerTitle_Gorev.Name = "xrLblDigerTitle_Gorev";
-            this.xrLblDigerTitle_Gorev.SizeF = new System.Drawing.SizeF(802F, 23.20837F);
+            this.xrLblDigerTitle_Gorev.SizeF = new System.Drawing.SizeF(771.8889F, 23.20837F);
             this.xrLblDigerTitle_Gorev.Text = "Görev devri";
             // 
             // xrLblDigerVal_Gorev
@@ -2066,10 +2061,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[GozlemselFormu].[GOREVDEVRI]")});
             this.xrLblDigerVal_Gorev.Font = new System.Drawing.Font("Arial", 9F);
             this.xrLblDigerVal_Gorev.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerVal_Gorev.LocationFloat = new DevExpress.Utils.PointFloat(0F, 23.20837F);
+            this.xrLblDigerVal_Gorev.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 23.20844F);
             this.xrLblDigerVal_Gorev.Multiline = true;
             this.xrLblDigerVal_Gorev.Name = "xrLblDigerVal_Gorev";
-            this.xrLblDigerVal_Gorev.SizeF = new System.Drawing.SizeF(802F, 48.79163F);
+            this.xrLblDigerVal_Gorev.SizeF = new System.Drawing.SizeF(771.8889F, 48.79163F);
             this.xrLblDigerVal_Gorev.StylePriority.UseBorders = false;
             // 
             // xrRowDiger_Otorite
@@ -2095,20 +2090,20 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRichText2.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Html", "[GozlemselFormu].[DIGERSAGLIKOTORITELERI]")});
             this.xrRichText2.Font = new System.Drawing.Font("Arial", 9F);
-            this.xrRichText2.LocationFloat = new DevExpress.Utils.PointFloat(0F, 27.37506F);
+            this.xrRichText2.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 27.37512F);
             this.xrRichText2.Name = "xrRichText2";
             this.xrRichText2.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100F);
             this.xrRichText2.SerializableRtfString = resources.GetString("xrRichText2.SerializableRtfString");
-            this.xrRichText2.SizeF = new System.Drawing.SizeF(804F, 58.87506F);
+            this.xrRichText2.SizeF = new System.Drawing.SizeF(771.8889F, 58.875F);
             this.xrRichText2.StylePriority.UseBorders = false;
             // 
             // xrLblDigerTitle_Otorite
             // 
             this.xrLblDigerTitle_Otorite.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.xrLblDigerTitle_Otorite.ForeColor = System.Drawing.Color.Black;
-            this.xrLblDigerTitle_Otorite.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrLblDigerTitle_Otorite.LocationFloat = new DevExpress.Utils.PointFloat(2.861023E-05F, 0F);
             this.xrLblDigerTitle_Otorite.Name = "xrLblDigerTitle_Otorite";
-            this.xrLblDigerTitle_Otorite.SizeF = new System.Drawing.SizeF(802F, 27.37506F);
+            this.xrLblDigerTitle_Otorite.SizeF = new System.Drawing.SizeF(771.8889F, 27.37512F);
             this.xrLblDigerTitle_Otorite.Text = "Diğer sağlık otoritelerine başvuru";
             // 
             // ArastirmaEkibi
@@ -2137,11 +2132,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecEkip.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecEkip.LocationFloat = new DevExpress.Utils.PointFloat(0F, 10F);
+            this.xrTableSecEkip.LocationFloat = new DevExpress.Utils.PointFloat(15.00009F, 9.999874F);
             this.xrTableSecEkip.Name = "xrTableSecEkip";
             this.xrTableSecEkip.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecEkip});
-            this.xrTableSecEkip.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecEkip.SizeF = new System.Drawing.SizeF(771.889F, 28F);
             // 
             // xrRowSecEkip
             // 
@@ -2165,10 +2160,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLabelEkipNotlar.Font = new System.Drawing.Font("Arial", 8F, System.Drawing.FontStyle.Italic);
             this.xrLabelEkipNotlar.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(70)))), ((int)(((byte)(70)))), ((int)(((byte)(70)))));
-            this.xrLabelEkipNotlar.LocationFloat = new DevExpress.Utils.PointFloat(0F, 42F);
+            this.xrLabelEkipNotlar.LocationFloat = new DevExpress.Utils.PointFloat(15.00009F, 41.99995F);
             this.xrLabelEkipNotlar.Multiline = true;
             this.xrLabelEkipNotlar.Name = "xrLabelEkipNotlar";
-            this.xrLabelEkipNotlar.SizeF = new System.Drawing.SizeF(802F, 48F);
+            this.xrLabelEkipNotlar.SizeF = new System.Drawing.SizeF(771.889F, 48F);
             this.xrLabelEkipNotlar.Text = resources.GetString("xrLabelEkipNotlar.Text");
             // 
             // xrTableEkipHeader
@@ -2176,13 +2171,13 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableEkipHeader.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableEkipHeader.LocationFloat = new DevExpress.Utils.PointFloat(0F, 95F);
+            this.xrTableEkipHeader.LocationFloat = new DevExpress.Utils.PointFloat(15.00009F, 95.00007F);
             this.xrTableEkipHeader.Name = "xrTableEkipHeader";
             this.xrTableEkipHeader.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowEkipHdr1,
             this.xrRowEkipHdr2,
             this.xrRowEkipHdr3});
-            this.xrTableEkipHeader.SizeF = new System.Drawing.SizeF(802F, 75F);
+            this.xrTableEkipHeader.SizeF = new System.Drawing.SizeF(771.889F, 74.99999F);
             // 
             // xrRowEkipHdr1
             // 
@@ -2318,11 +2313,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableEkipDetay.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableEkipDetay.LocationFloat = new DevExpress.Utils.PointFloat(0F, 0F);
+            this.xrTableEkipDetay.LocationFloat = new DevExpress.Utils.PointFloat(14.99967F, 0F);
             this.xrTableEkipDetay.Name = "xrTableEkipDetay";
             this.xrTableEkipDetay.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowEkipDetay});
-            this.xrTableEkipDetay.SizeF = new System.Drawing.SizeF(802F, 25F);
+            this.xrTableEkipDetay.SizeF = new System.Drawing.SizeF(771.8894F, 25F);
             // 
             // xrRowEkipDetay
             // 
@@ -2411,11 +2406,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRichText1.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Html", "[GozlemselFormu].[DEGERLENDIRMESEMASI]")});
             this.xrRichText1.Font = new System.Drawing.Font("Arial", 9.75F);
-            this.xrRichText1.LocationFloat = new DevExpress.Utils.PointFloat(0F, 59.99997F);
+            this.xrRichText1.LocationFloat = new DevExpress.Utils.PointFloat(14.99967F, 59.99981F);
             this.xrRichText1.Name = "xrRichText1";
             this.xrRichText1.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100F);
             this.xrRichText1.SerializableRtfString = resources.GetString("xrRichText1.SerializableRtfString");
-            this.xrRichText1.SizeF = new System.Drawing.SizeF(801.9999F, 59.79169F);
+            this.xrRichText1.SizeF = new System.Drawing.SizeF(771.8893F, 59.79169F);
             this.xrRichText1.StylePriority.UseFont = false;
             // 
             // xrTableSecCizelge
@@ -2423,11 +2418,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecCizelge.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecCizelge.LocationFloat = new DevExpress.Utils.PointFloat(0F, 10F);
+            this.xrTableSecCizelge.LocationFloat = new DevExpress.Utils.PointFloat(14.99967F, 9.999874F);
             this.xrTableSecCizelge.Name = "xrTableSecCizelge";
             this.xrTableSecCizelge.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecCizelge});
-            this.xrTableSecCizelge.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecCizelge.SizeF = new System.Drawing.SizeF(771.8894F, 28F);
             // 
             // xrRowSecCizelge
             // 
@@ -2451,9 +2446,9 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrLabelCizelgeNot.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Italic);
             this.xrLabelCizelgeNot.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.xrLabelCizelgeNot.LocationFloat = new DevExpress.Utils.PointFloat(0F, 40F);
+            this.xrLabelCizelgeNot.LocationFloat = new DevExpress.Utils.PointFloat(14.99967F, 40.00006F);
             this.xrLabelCizelgeNot.Name = "xrLabelCizelgeNot";
-            this.xrLabelCizelgeNot.SizeF = new System.Drawing.SizeF(802F, 20F);
+            this.xrLabelCizelgeNot.SizeF = new System.Drawing.SizeF(771.8894F, 20.00001F);
             this.xrLabelCizelgeNot.Text = "Çalışmada yapılacak olan değerlendirmeleri aşağıdaki örnek tablo gibi çizelgeleyi" +
     "niz";
             // 
@@ -2479,29 +2474,29 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrChkEtikOnay.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULONAY] == 1, \'Checked\', \'Unchecked\')")});
             this.xrChkEtikOnay.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
-            this.xrChkEtikOnay.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 332F);
+            this.xrChkEtikOnay.LocationFloat = new DevExpress.Utils.PointFloat(13.50013F, 332.0002F);
             this.xrChkEtikOnay.Name = "xrChkEtikOnay";
-            this.xrChkEtikOnay.SizeF = new System.Drawing.SizeF(18F, 18F);
+            this.xrChkEtikOnay.SizeF = new System.Drawing.SizeF(2F, 18F);
             // 
             // xrChkEtikRed
             // 
             this.xrChkEtikRed.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULRED] == 1, \'Checked\', \'Unchecked\')")});
             this.xrChkEtikRed.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
-            this.xrChkEtikRed.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 74F);
+            this.xrChkEtikRed.LocationFloat = new DevExpress.Utils.PointFloat(13.50013F, 74.00002F);
             this.xrChkEtikRed.Name = "xrChkEtikRed";
-            this.xrChkEtikRed.SizeF = new System.Drawing.SizeF(18F, 18F);
+            this.xrChkEtikRed.SizeF = new System.Drawing.SizeF(2F, 18.00001F);
             // 
             // xrTableSecEtik
             // 
             this.xrTableSecEtik.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecEtik.LocationFloat = new DevExpress.Utils.PointFloat(0F, 10F);
+            this.xrTableSecEtik.LocationFloat = new DevExpress.Utils.PointFloat(14.99973F, 9.99993F);
             this.xrTableSecEtik.Name = "xrTableSecEtik";
             this.xrTableSecEtik.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecEtik});
-            this.xrTableSecEtik.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecEtik.SizeF = new System.Drawing.SizeF(771.8893F, 28F);
             // 
             // xrRowSecEtik
             // 
@@ -2526,7 +2521,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableEtik.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableEtik.LocationFloat = new DevExpress.Utils.PointFloat(0F, 63.9999F);
+            this.xrTableEtik.LocationFloat = new DevExpress.Utils.PointFloat(14.99973F, 63.99992F);
             this.xrTableEtik.Name = "xrTableEtik";
             this.xrTableEtik.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowEtik1,
@@ -2543,7 +2538,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowEtik10,
             this.xrRowEtik11,
             this.xrRowEtik12});
-            this.xrTableEtik.SizeF = new System.Drawing.SizeF(802F, 406.5001F);
+            this.xrTableEtik.SizeF = new System.Drawing.SizeF(771.8893F, 406.5001F);
             // 
             // xrRowEtik1
             // 
@@ -3050,12 +3045,12 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableBelgeler.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableBelgeler.LocationFloat = new DevExpress.Utils.PointFloat(0F, 42F);
+            this.xrTableBelgeler.LocationFloat = new DevExpress.Utils.PointFloat(13.50008F, 42.00006F);
             this.xrTableBelgeler.Name = "xrTableBelgeler";
             this.xrTableBelgeler.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowBelgeler1,
             this.xrRowBelgeler2});
-            this.xrTableBelgeler.SizeF = new System.Drawing.SizeF(802F, 190F);
+            this.xrTableBelgeler.SizeF = new System.Drawing.SizeF(773.3891F, 190F);
             // 
             // xrRowBelgeler1
             // 
@@ -3098,11 +3093,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecFiziki.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecFiziki.LocationFloat = new DevExpress.Utils.PointFloat(0F, 237F);
+            this.xrTableSecFiziki.LocationFloat = new DevExpress.Utils.PointFloat(13.50008F, 237F);
             this.xrTableSecFiziki.Name = "xrTableSecFiziki";
             this.xrTableSecFiziki.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecFiziki});
-            this.xrTableSecFiziki.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecFiziki.SizeF = new System.Drawing.SizeF(773.3891F, 27.99998F);
             // 
             // xrRowSecFiziki
             // 
@@ -3127,12 +3122,12 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableFiziki.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableFiziki.LocationFloat = new DevExpress.Utils.PointFloat(0F, 269F);
+            this.xrTableFiziki.LocationFloat = new DevExpress.Utils.PointFloat(13.50008F, 268.9999F);
             this.xrTableFiziki.Name = "xrTableFiziki";
             this.xrTableFiziki.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowFiziki1,
             this.xrRowFiziki2});
-            this.xrTableFiziki.SizeF = new System.Drawing.SizeF(802F, 120F);
+            this.xrTableFiziki.SizeF = new System.Drawing.SizeF(773.3891F, 120F);
             // 
             // xrRowFiziki1
             // 
@@ -3175,11 +3170,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableSecImza.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableSecImza.LocationFloat = new DevExpress.Utils.PointFloat(0F, 394F);
+            this.xrTableSecImza.LocationFloat = new DevExpress.Utils.PointFloat(13.50008F, 393.9999F);
             this.xrTableSecImza.Name = "xrTableSecImza";
             this.xrTableSecImza.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowSecImza});
-            this.xrTableSecImza.SizeF = new System.Drawing.SizeF(802F, 28F);
+            this.xrTableSecImza.SizeF = new System.Drawing.SizeF(773.3891F, 28F);
             // 
             // xrRowSecImza
             // 
@@ -3204,7 +3199,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableImza.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
             | DevExpress.XtraPrinting.BorderSide.Right) 
             | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableImza.LocationFloat = new DevExpress.Utils.PointFloat(0F, 426F);
+            this.xrTableImza.LocationFloat = new DevExpress.Utils.PointFloat(13.50008F, 425.9999F);
             this.xrTableImza.Name = "xrTableImza";
             this.xrTableImza.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
             this.xrRowImza1,
@@ -3214,7 +3209,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowImza5,
             this.xrRowImza6,
             this.xrRowImza7});
-            this.xrTableImza.SizeF = new System.Drawing.SizeF(802F, 280F);
+            this.xrTableImza.SizeF = new System.Drawing.SizeF(773.3891F, 280F);
             // 
             // xrRowImza1
             // 
@@ -3407,6 +3402,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrTableCell5.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrTableCell5.Weight = 0.375D;
             // 
+            // objectDataSource1
+            // 
+            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
+            this.objectDataSource1.Name = "objectDataSource1";
+            // 
             // rprGozlemselCalismalarBasvuruForm
             // 
             this.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -3424,7 +3424,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.objectDataSource1});
             this.DataSource = this.objectDataSource1;
             this.Font = new System.Drawing.Font("Arial", 9.75F);
-            this.Margins = new System.Drawing.Printing.Margins(12, 11, 20, 25);
+            this.Margins = new System.Drawing.Printing.Margins(11, 11, 20, 25);
             this.PageHeight = 1169;
             this.PageWidth = 827;
             this.PaperKind = System.Drawing.Printing.PaperKind.A4;
@@ -3433,7 +3433,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).EndInit();
@@ -3450,6 +3449,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this)).EndInit();
 
         }
