@@ -147,6 +147,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezNo = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezAd = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezHekim = new DevExpress.XtraReports.UI.XRTableCell();
+            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
             this.DigerBilgiler = new DevExpress.XtraReports.UI.DetailReportBand();
             this.DigerBilgilerDetay = new DevExpress.XtraReports.UI.DetailBand();
             this.xrTableSecDiger = new DevExpress.XtraReports.UI.XRTable();
@@ -221,10 +222,18 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrLabelCizelgeNot = new DevExpress.XtraReports.UI.XRLabel();
             this.EtikKurul = new DevExpress.XtraReports.UI.DetailReportBand();
             this.EtikKurulDetay = new DevExpress.XtraReports.UI.DetailBand();
+            this.xrChkEtikOnay = new DevExpress.XtraReports.UI.XRCheckBox();
+            this.xrChkEtikRed = new DevExpress.XtraReports.UI.XRCheckBox();
             this.xrTableSecEtik = new DevExpress.XtraReports.UI.XRTable();
             this.xrRowSecEtik = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellSecEtik = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrTableEtik = new DevExpress.XtraReports.UI.XRTable();
+            this.xrRowEtik1 = new DevExpress.XtraReports.UI.XRTableRow();
+            this.xrCellEtik1Chk = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrCellEtik1Text = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableRow1 = new DevExpress.XtraReports.UI.XRTableRow();
+            this.xrTableCell1 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell2 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrRowEtik2 = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellEtik2Empty = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellEtik2Lbl = new DevExpress.XtraReports.UI.XRTableCell();
@@ -253,8 +262,10 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellEtik8Val = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrRowEtik9 = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellEtik9Chk = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrChkEtikOnay = new DevExpress.XtraReports.UI.XRCheckBox();
             this.xrCellEtik9Text = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableRow2 = new DevExpress.XtraReports.UI.XRTableRow();
+            this.xrTableCell3 = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell4 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrRowEtik10 = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellEtik10Empty = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellEtik10Lbl = new DevExpress.XtraReports.UI.XRTableCell();
@@ -307,21 +318,12 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowImza7 = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellImza7Lbl = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellImza7Val = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrTableRow1 = new DevExpress.XtraReports.UI.XRTableRow();
-            this.xrTableCell1 = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrTableCell2 = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrCellEtik1Text = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrRowEtik1 = new DevExpress.XtraReports.UI.XRTableRow();
-            this.xrCellEtik1Chk = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrChkEtikRed = new DevExpress.XtraReports.UI.XRCheckBox();
-            this.xrTableRow2 = new DevExpress.XtraReports.UI.XRTableRow();
-            this.xrTableCell3 = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrTableCell4 = new DevExpress.XtraReports.UI.XRTableCell();
-            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
+            this.xrTableCell5 = new DevExpress.XtraReports.UI.XRTableCell();
             ((System.ComponentModel.ISupportInitialize)(this.xrTablePH)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).BeginInit();
@@ -338,7 +340,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this)).BeginInit();
             // 
             // TopMargin
@@ -588,7 +589,8 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrRowCO_Destekleyici.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
             this.xrCellCO_DestekleyiciLbl,
-            this.xrCellCO_DestekleyiciVal});
+            this.xrCellCO_DestekleyiciVal,
+            this.xrTableCell5});
             this.xrRowCO_Destekleyici.Name = "xrRowCO_Destekleyici";
             this.xrRowCO_Destekleyici.Weight = 1D;
             // 
@@ -606,6 +608,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             // xrCellCO_DestekleyiciVal
             // 
+            this.xrCellCO_DestekleyiciVal.AllowMarkupText = true;
             this.xrCellCO_DestekleyiciVal.BackColor = System.Drawing.Color.Transparent;
             this.xrCellCO_DestekleyiciVal.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICI]")});
@@ -615,7 +618,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellCO_DestekleyiciVal.Name = "xrCellCO_DestekleyiciVal";
             this.xrCellCO_DestekleyiciVal.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 5, 4, 4, 100F);
             this.xrCellCO_DestekleyiciVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
-            this.xrCellCO_DestekleyiciVal.Weight = 0.75D;
+            this.xrCellCO_DestekleyiciVal.Weight = 0.375D;
             // 
             // xrRowCO_YasalTemsilci
             // 
@@ -639,6 +642,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             // xrCellCO_YasalTemsilciVal
             // 
+            this.xrCellCO_YasalTemsilciVal.AllowMarkupText = true;
             this.xrCellCO_YasalTemsilciVal.BackColor = System.Drawing.Color.Transparent;
             this.xrCellCO_YasalTemsilciVal.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICITEMSILCI]")});
@@ -1731,6 +1735,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezHekim.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellMerkezHekim.Weight = 0.46D;
             // 
+            // objectDataSource1
+            // 
+            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
+            this.objectDataSource1.Name = "objectDataSource1";
+            // 
             // DigerBilgiler
             // 
             this.DigerBilgiler.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -2465,6 +2474,24 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.EtikKurulDetay.HeightF = 473.9575F;
             this.EtikKurulDetay.Name = "EtikKurulDetay";
             // 
+            // xrChkEtikOnay
+            // 
+            this.xrChkEtikOnay.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULONAY] == 1, \'Checked\', \'Unchecked\')")});
+            this.xrChkEtikOnay.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
+            this.xrChkEtikOnay.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 332F);
+            this.xrChkEtikOnay.Name = "xrChkEtikOnay";
+            this.xrChkEtikOnay.SizeF = new System.Drawing.SizeF(18F, 18F);
+            // 
+            // xrChkEtikRed
+            // 
+            this.xrChkEtikRed.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULRED] == 1, \'Checked\', \'Unchecked\')")});
+            this.xrChkEtikRed.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
+            this.xrChkEtikRed.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 74F);
+            this.xrChkEtikRed.Name = "xrChkEtikRed";
+            this.xrChkEtikRed.SizeF = new System.Drawing.SizeF(18F, 18F);
+            // 
             // xrTableSecEtik
             // 
             this.xrTableSecEtik.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
@@ -2517,6 +2544,67 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowEtik11,
             this.xrRowEtik12});
             this.xrTableEtik.SizeF = new System.Drawing.SizeF(802F, 406.5001F);
+            // 
+            // xrRowEtik1
+            // 
+            this.xrRowEtik1.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
+            this.xrCellEtik1Chk,
+            this.xrCellEtik1Text});
+            this.xrRowEtik1.Name = "xrRowEtik1";
+            this.xrRowEtik1.Weight = 0.971767055997367D;
+            // 
+            // xrCellEtik1Chk
+            // 
+            this.xrCellEtik1Chk.Name = "xrCellEtik1Chk";
+            this.xrCellEtik1Chk.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrCellEtik1Chk.RowSpan = 2;
+            this.xrCellEtik1Chk.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrCellEtik1Chk.Weight = 0.06D;
+            // 
+            // xrCellEtik1Text
+            // 
+            this.xrCellEtik1Text.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
+            | DevExpress.XtraPrinting.BorderSide.Right)));
+            this.xrCellEtik1Text.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
+            this.xrCellEtik1Text.Multiline = true;
+            this.xrCellEtik1Text.Name = "xrCellEtik1Text";
+            this.xrCellEtik1Text.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrCellEtik1Text.StylePriority.UseBorders = false;
+            this.xrCellEtik1Text.Text = "Çalışmaya etik kurul tarafından daha önce verilmiş red kararı var \r\n";
+            this.xrCellEtik1Text.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
+            this.xrCellEtik1Text.Weight = 0.94D;
+            // 
+            // xrTableRow1
+            // 
+            this.xrTableRow1.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
+            this.xrTableCell1,
+            this.xrTableCell2});
+            this.xrTableRow1.Name = "xrTableRow1";
+            this.xrTableRow1.Weight = 1.407035733858564D;
+            // 
+            // xrTableCell1
+            // 
+            this.xrTableCell1.Multiline = true;
+            this.xrTableCell1.Name = "xrTableCell1";
+            this.xrTableCell1.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrTableCell1.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell1.Weight = 0.06D;
+            // 
+            // xrTableCell2
+            // 
+            this.xrTableCell2.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.xrTableCell2.ForeColor = System.Drawing.Color.Red;
+            this.xrTableCell2.Multiline = true;
+            this.xrTableCell2.Name = "xrTableCell2";
+            this.xrTableCell2.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrTableCell2.StylePriority.UseBorders = false;
+            this.xrTableCell2.StylePriority.UseFont = false;
+            this.xrTableCell2.StylePriority.UseForeColor = false;
+            this.xrTableCell2.Text = resources.GetString("xrTableCell2.Text");
+            this.xrTableCell2.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
+            this.xrTableCell2.Weight = 0.94D;
             // 
             // xrRowEtik2
             // 
@@ -2766,15 +2854,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellEtik9Chk.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
             this.xrCellEtik9Chk.Weight = 0.06D;
             // 
-            // xrChkEtikOnay
-            // 
-            this.xrChkEtikOnay.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
-            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULONAY] == 1, \'Checked\', \'Unchecked\')")});
-            this.xrChkEtikOnay.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
-            this.xrChkEtikOnay.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 332F);
-            this.xrChkEtikOnay.Name = "xrChkEtikOnay";
-            this.xrChkEtikOnay.SizeF = new System.Drawing.SizeF(18F, 18F);
-            // 
             // xrCellEtik9Text
             // 
             this.xrCellEtik9Text.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
@@ -2787,6 +2866,38 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellEtik9Text.Text = "Çalışmaya ait etik kurul onayı var\r\n";
             this.xrCellEtik9Text.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
             this.xrCellEtik9Text.Weight = 0.94D;
+            // 
+            // xrTableRow2
+            // 
+            this.xrTableRow2.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
+            this.xrTableCell3,
+            this.xrTableCell4});
+            this.xrTableRow2.Name = "xrTableRow2";
+            this.xrTableRow2.Weight = 1.3361767071785009D;
+            // 
+            // xrTableCell3
+            // 
+            this.xrTableCell3.Multiline = true;
+            this.xrTableCell3.Name = "xrTableCell3";
+            this.xrTableCell3.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrTableCell3.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+            this.xrTableCell3.Weight = 0.06D;
+            // 
+            // xrTableCell4
+            // 
+            this.xrTableCell4.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell4.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.xrTableCell4.ForeColor = System.Drawing.Color.Red;
+            this.xrTableCell4.Multiline = true;
+            this.xrTableCell4.Name = "xrTableCell4";
+            this.xrTableCell4.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
+            this.xrTableCell4.StylePriority.UseBorders = false;
+            this.xrTableCell4.StylePriority.UseFont = false;
+            this.xrTableCell4.StylePriority.UseForeColor = false;
+            this.xrTableCell4.Text = resources.GetString("xrTableCell4.Text");
+            this.xrTableCell4.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
+            this.xrTableCell4.Weight = 0.94D;
             // 
             // xrRowEtik10
             // 
@@ -3282,112 +3393,19 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellImza7Val.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellImza7Val.Weight = 0.68D;
             // 
-            // xrTableRow1
+            // xrTableCell5
             // 
-            this.xrTableRow1.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
-            this.xrTableCell1,
-            this.xrTableCell2});
-            this.xrTableRow1.Name = "xrTableRow1";
-            this.xrTableRow1.Weight = 1.407035733858564D;
-            // 
-            // xrTableCell1
-            // 
-            this.xrTableCell1.Multiline = true;
-            this.xrTableCell1.Name = "xrTableCell1";
-            this.xrTableCell1.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrTableCell1.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
-            this.xrTableCell1.Weight = 0.06D;
-            // 
-            // xrTableCell2
-            // 
-            this.xrTableCell2.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
-            | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableCell2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.xrTableCell2.ForeColor = System.Drawing.Color.Red;
-            this.xrTableCell2.Multiline = true;
-            this.xrTableCell2.Name = "xrTableCell2";
-            this.xrTableCell2.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrTableCell2.StylePriority.UseBorders = false;
-            this.xrTableCell2.StylePriority.UseFont = false;
-            this.xrTableCell2.StylePriority.UseForeColor = false;
-            this.xrTableCell2.Text = resources.GetString("xrTableCell2.Text");
-            this.xrTableCell2.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
-            this.xrTableCell2.Weight = 0.94D;
-            // 
-            // xrCellEtik1Text
-            // 
-            this.xrCellEtik1Text.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
-            | DevExpress.XtraPrinting.BorderSide.Right)));
-            this.xrCellEtik1Text.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
-            this.xrCellEtik1Text.Multiline = true;
-            this.xrCellEtik1Text.Name = "xrCellEtik1Text";
-            this.xrCellEtik1Text.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrCellEtik1Text.StylePriority.UseBorders = false;
-            this.xrCellEtik1Text.Text = "Çalışmaya etik kurul tarafından daha önce verilmiş red kararı var \r\n";
-            this.xrCellEtik1Text.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
-            this.xrCellEtik1Text.Weight = 0.94D;
-            // 
-            // xrRowEtik1
-            // 
-            this.xrRowEtik1.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
-            this.xrCellEtik1Chk,
-            this.xrCellEtik1Text});
-            this.xrRowEtik1.Name = "xrRowEtik1";
-            this.xrRowEtik1.Weight = 0.971767055997367D;
-            // 
-            // xrCellEtik1Chk
-            // 
-            this.xrCellEtik1Chk.Name = "xrCellEtik1Chk";
-            this.xrCellEtik1Chk.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrCellEtik1Chk.RowSpan = 2;
-            this.xrCellEtik1Chk.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
-            this.xrCellEtik1Chk.Weight = 0.06D;
-            // 
-            // xrChkEtikRed
-            // 
-            this.xrChkEtikRed.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
-            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "CheckBoxState", "Iif([GozlemselFormu].[ETIKKURULRED] == 1, \'Checked\', \'Unchecked\')")});
-            this.xrChkEtikRed.GlyphOptions.Alignment = DevExpress.Utils.HorzAlignment.Center;
-            this.xrChkEtikRed.LocationFloat = new DevExpress.Utils.PointFloat(12.00002F, 74F);
-            this.xrChkEtikRed.Name = "xrChkEtikRed";
-            this.xrChkEtikRed.SizeF = new System.Drawing.SizeF(18F, 18F);
-            // 
-            // xrTableRow2
-            // 
-            this.xrTableRow2.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
-            this.xrTableCell3,
-            this.xrTableCell4});
-            this.xrTableRow2.Name = "xrTableRow2";
-            this.xrTableRow2.Weight = 1.3361767071785009D;
-            // 
-            // xrTableCell3
-            // 
-            this.xrTableCell3.Multiline = true;
-            this.xrTableCell3.Name = "xrTableCell3";
-            this.xrTableCell3.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrTableCell3.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
-            this.xrTableCell3.Weight = 0.06D;
-            // 
-            // xrTableCell4
-            // 
-            this.xrTableCell4.Borders = ((DevExpress.XtraPrinting.BorderSide)(((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Right) 
-            | DevExpress.XtraPrinting.BorderSide.Bottom)));
-            this.xrTableCell4.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.xrTableCell4.ForeColor = System.Drawing.Color.Red;
-            this.xrTableCell4.Multiline = true;
-            this.xrTableCell4.Name = "xrTableCell4";
-            this.xrTableCell4.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
-            this.xrTableCell4.StylePriority.UseBorders = false;
-            this.xrTableCell4.StylePriority.UseFont = false;
-            this.xrTableCell4.StylePriority.UseForeColor = false;
-            this.xrTableCell4.Text = resources.GetString("xrTableCell4.Text");
-            this.xrTableCell4.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft;
-            this.xrTableCell4.Weight = 0.94D;
-            // 
-            // objectDataSource1
-            // 
-            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
-            this.objectDataSource1.Name = "objectDataSource1";
+            this.xrTableCell5.AllowMarkupText = true;
+            this.xrTableCell5.BackColor = System.Drawing.Color.Transparent;
+            this.xrTableCell5.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICI2]")});
+            this.xrTableCell5.Font = new System.Drawing.Font("Arial", 9F);
+            this.xrTableCell5.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell5.Multiline = true;
+            this.xrTableCell5.Name = "xrTableCell5";
+            this.xrTableCell5.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 5, 4, 4, 100F);
+            this.xrTableCell5.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
+            this.xrTableCell5.Weight = 0.375D;
             // 
             // rprGozlemselCalismalarBasvuruForm
             // 
@@ -3415,6 +3433,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).EndInit();
@@ -3431,7 +3450,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this)).EndInit();
 
         }
@@ -3736,5 +3754,6 @@ namespace TaekReport.KAEK.GozlemselIlac
         private DevExpress.XtraReports.UI.XRTableRow xrTableRow2;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell3;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell4;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell5;
     }
 }
