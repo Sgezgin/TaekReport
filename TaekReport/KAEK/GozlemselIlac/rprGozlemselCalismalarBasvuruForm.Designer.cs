@@ -47,6 +47,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowCO_Destekleyici = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellCO_DestekleyiciLbl = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellCO_DestekleyiciVal = new DevExpress.XtraReports.UI.XRTableCell();
+            this.xrTableCell5 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrRowCO_YasalTemsilci = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellCO_YasalTemsilciLbl = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellCO_YasalTemsilciVal = new DevExpress.XtraReports.UI.XRTableCell();
@@ -147,6 +148,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezNo = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezAd = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellMerkezHekim = new DevExpress.XtraReports.UI.XRTableCell();
+            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
             this.DigerBilgiler = new DevExpress.XtraReports.UI.DetailReportBand();
             this.DigerBilgilerDetay = new DevExpress.XtraReports.UI.DetailBand();
             this.xrTableSecDiger = new DevExpress.XtraReports.UI.XRTable();
@@ -317,12 +319,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrRowImza7 = new DevExpress.XtraReports.UI.XRTableRow();
             this.xrCellImza7Lbl = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCellImza7Val = new DevExpress.XtraReports.UI.XRTableCell();
-            this.xrTableCell5 = new DevExpress.XtraReports.UI.XRTableCell();
-            this.objectDataSource1 = new DevExpress.DataAccess.ObjectBinding.ObjectDataSource(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.xrTablePH)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).BeginInit();
@@ -339,7 +340,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this)).BeginInit();
             // 
             // TopMargin
@@ -620,6 +620,20 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellCO_DestekleyiciVal.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellCO_DestekleyiciVal.Weight = 0.375D;
             // 
+            // xrTableCell5
+            // 
+            this.xrTableCell5.AllowMarkupText = true;
+            this.xrTableCell5.BackColor = System.Drawing.Color.Transparent;
+            this.xrTableCell5.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICI2]")});
+            this.xrTableCell5.Font = new System.Drawing.Font("Arial", 9F);
+            this.xrTableCell5.ForeColor = System.Drawing.Color.Black;
+            this.xrTableCell5.Multiline = true;
+            this.xrTableCell5.Name = "xrTableCell5";
+            this.xrTableCell5.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 5, 4, 4, 100F);
+            this.xrTableCell5.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
+            this.xrTableCell5.Weight = 0.375D;
+            // 
             // xrRowCO_YasalTemsilci
             // 
             this.xrRowCO_YasalTemsilci.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
@@ -711,7 +725,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             // 
             this.xrCellCO_ProtokolKoduVal.BackColor = System.Drawing.Color.Transparent;
             this.xrCellCO_ProtokolKoduVal.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
-            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[PROTOKOLKODU]")});
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[ARASTIRMAPROTOKOLKODU]")});
             this.xrCellCO_ProtokolKoduVal.Font = new System.Drawing.Font("Arial", 9F);
             this.xrCellCO_ProtokolKoduVal.ForeColor = System.Drawing.Color.Black;
             this.xrCellCO_ProtokolKoduVal.Multiline = true;
@@ -1734,6 +1748,11 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellMerkezHekim.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 3, 3, 100F);
             this.xrCellMerkezHekim.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellMerkezHekim.Weight = 0.46D;
+            // 
+            // objectDataSource1
+            // 
+            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
+            this.objectDataSource1.Name = "objectDataSource1";
             // 
             // DigerBilgiler
             // 
@@ -3388,25 +3407,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             this.xrCellImza7Val.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrCellImza7Val.Weight = 0.68D;
             // 
-            // xrTableCell5
-            // 
-            this.xrTableCell5.AllowMarkupText = true;
-            this.xrTableCell5.BackColor = System.Drawing.Color.Transparent;
-            this.xrTableCell5.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
-            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[BASVURUFORMU].[DESTEKLEYICI2]")});
-            this.xrTableCell5.Font = new System.Drawing.Font("Arial", 9F);
-            this.xrTableCell5.ForeColor = System.Drawing.Color.Black;
-            this.xrTableCell5.Multiline = true;
-            this.xrTableCell5.Name = "xrTableCell5";
-            this.xrTableCell5.Padding = new DevExpress.XtraPrinting.PaddingInfo(5, 5, 4, 4, 100F);
-            this.xrTableCell5.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
-            this.xrTableCell5.Weight = 0.375D;
-            // 
-            // objectDataSource1
-            // 
-            this.objectDataSource1.DataSource = typeof(TaekReport.KAEK.Models.RaporModel.GozlemselCalismalarBasvuruFormu);
-            this.objectDataSource1.Name = "objectDataSource1";
-            // 
             // rprGozlemselCalismalarBasvuruForm
             // 
             this.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -3433,6 +3433,7 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableCalisma)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableMerkezDetay)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableDiger)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText2)).EndInit();
@@ -3449,7 +3450,6 @@ namespace TaekReport.KAEK.GozlemselIlac
             ((System.ComponentModel.ISupportInitialize)(this.xrTableFiziki)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableSecImza)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTableImza)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.objectDataSource1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this)).EndInit();
 
         }
