@@ -259,8 +259,6 @@
             this.xrCheckBox17 = new DevExpress.XtraReports.UI.XRCheckBox();
             this.xrTableCell575 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrCheckBox18 = new DevExpress.XtraReports.UI.XRCheckBox();
-            this.xrTableRow163 = new DevExpress.XtraReports.UI.XRTableRow();
-            this.xrTableCell576 = new DevExpress.XtraReports.UI.XRTableCell();
             this.GroupHeader7 = new DevExpress.XtraReports.UI.GroupHeaderBand();
             this.xrTable8 = new DevExpress.XtraReports.UI.XRTable();
             this.xrTableRow43 = new DevExpress.XtraReports.UI.XRTableRow();
@@ -3805,7 +3803,7 @@
             // 
             this.Detail13.Controls.AddRange(new DevExpress.XtraReports.UI.XRControl[] {
             this.xrTable31});
-            this.Detail13.HeightF = 40.74211F;
+            this.Detail13.HeightF = 25.59445F;
             this.Detail13.Name = "Detail13";
             // 
             // xrTable31
@@ -3814,9 +3812,8 @@
             this.xrTable31.Name = "xrTable31";
             this.xrTable31.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 96F);
             this.xrTable31.Rows.AddRange(new DevExpress.XtraReports.UI.XRTableRow[] {
-            this.xrTableRow162,
-            this.xrTableRow163});
-            this.xrTable31.SizeF = new System.Drawing.SizeF(756.5271F, 40F);
+            this.xrTableRow162});
+            this.xrTable31.SizeF = new System.Drawing.SizeF(756.5271F, 25F);
             // 
             // xrTableRow162
             // 
@@ -3869,6 +3866,8 @@
             this.xrTableCell572.StylePriority.UseBorders = false;
             this.xrTableCell572.StylePriority.UseBorderWidth = false;
             this.xrTableCell572.StylePriority.UseFont = false;
+            this.xrTableCell572.StylePriority.UseTextAlignment = false;
+            this.xrTableCell572.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleLeft;
             this.xrTableCell572.Weight = 1.4798312797008431D;
             // 
             // xrTableCell573
@@ -3943,19 +3942,6 @@
             this.xrCheckBox18.StylePriority.UseBorders = false;
             this.xrCheckBox18.StylePriority.UseFont = false;
             this.xrCheckBox18.Text = "Uygun Değil";
-            // 
-            // xrTableRow163
-            // 
-            this.xrTableRow163.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
-            this.xrTableCell576});
-            this.xrTableRow163.Name = "xrTableRow163";
-            this.xrTableRow163.Weight = 0.29231041434744209D;
-            // 
-            // xrTableCell576
-            // 
-            this.xrTableCell576.Multiline = true;
-            this.xrTableCell576.Name = "xrTableCell576";
-            this.xrTableCell576.Weight = 2.8798946859787722D;
             // 
             // GroupHeader7
             // 
@@ -10565,8 +10551,6 @@
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell573;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell574;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell575;
-        private DevExpress.XtraReports.UI.XRTableRow xrTableRow163;
-        private DevExpress.XtraReports.UI.XRTableCell xrTableCell576;
         private DevExpress.XtraReports.UI.DetailReportBand DetailReport11;
         private DevExpress.XtraReports.UI.DetailBand Detail17;
         private DevExpress.XtraReports.UI.XRCheckBox xrCheckBox15;
