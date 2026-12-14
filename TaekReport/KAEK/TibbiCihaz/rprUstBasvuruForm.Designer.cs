@@ -98,6 +98,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell45 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrTableCell46 = new DevExpress.XtraReports.UI.XRTableCell();
             this.xrPageInfo2 = new DevExpress.XtraReports.UI.XRPageInfo();
+            this.xrTableCell23 = new DevExpress.XtraReports.UI.XRTableCell();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrTable2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.xrRichText1)).BeginInit();
@@ -132,7 +133,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrLabel1,
             this.xrTable1,
             this.xrTable2});
-            this.Detail.HeightF = 427.0833F;
+            this.Detail.HeightF = 507.2304F;
             this.Detail.Name = "Detail";
             // 
             // xrLabel1
@@ -207,7 +208,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableRow10,
             this.xrTableRow11,
             this.xrTableRow12});
-            this.xrTable2.SizeF = new System.Drawing.SizeF(766.4583F, 278.125F);
+            this.xrTable2.SizeF = new System.Drawing.SizeF(766.4583F, 285F);
             this.xrTable2.StylePriority.UseBorders = false;
             this.xrTable2.StylePriority.UseFont = false;
             this.xrTable2.StylePriority.UseTextAlignment = false;
@@ -433,7 +434,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell15.StylePriority.UseBorders = false;
             this.xrTableCell15.StylePriority.UseFont = false;
             this.xrTableCell15.Text = "Varsa destekleyicinin yasal temsilcisinin adý:";
-            this.xrTableCell15.Weight = 3.5833322143554684D;
+            this.xrTableCell15.Weight = 3.1979141235351558D;
             // 
             // xrTableCell16
             // 
@@ -448,15 +449,16 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell16.Padding = new DevExpress.XtraPrinting.PaddingInfo(4, 4, 4, 4, 100F);
             this.xrTableCell16.StylePriority.UseBorders = false;
             this.xrTableCell16.StylePriority.UsePadding = false;
-            this.xrTableCell16.Weight = 4.0812509155273453D;
+            this.xrTableCell16.Weight = 4.466669006347658D;
             // 
             // xrTableRow9
             // 
             this.xrTableRow9.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
             this.xrTableCell17,
-            this.xrTableCell18});
+            this.xrTableCell18,
+            this.xrTableCell23});
             this.xrTableRow9.Name = "xrTableRow9";
-            this.xrTableRow9.Weight = 1D;
+            this.xrTableRow9.Weight = 1.3999998798156137D;
             // 
             // xrTableCell17
             // 
@@ -469,7 +471,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell17.StylePriority.UseBorders = false;
             this.xrTableCell17.StylePriority.UseFont = false;
             this.xrTableCell17.Text = "Koordinatörün adý soyadý (tek merkezli araþtýrmada sorumlu araþtýrmacýnýn): ";
-            this.xrTableCell17.Weight = 4.6874996948242185D;
+            this.xrTableCell17.Weight = 3.197914733886718D;
             // 
             // xrTableCell18
             // 
@@ -481,7 +483,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell18.Multiline = true;
             this.xrTableCell18.Name = "xrTableCell18";
             this.xrTableCell18.StylePriority.UseBorders = false;
-            this.xrTableCell18.Weight = 2.9770834350585949D;
+            this.xrTableCell18.Weight = 2.8010429382324222D;
             // 
             // xrTableRow10
             // 
@@ -489,7 +491,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableCell19,
             this.xrTableCell20});
             this.xrTableRow10.Name = "xrTableRow10";
-            this.xrTableRow10.Weight = 1D;
+            this.xrTableRow10.Weight = 0.99999988555909458D;
             // 
             // xrTableCell19
             // 
@@ -521,7 +523,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableRow11.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
             this.xrTableCell21});
             this.xrTableRow11.Name = "xrTableRow11";
-            this.xrTableRow11.Weight = 1D;
+            this.xrTableRow11.Weight = 0.99999988555909458D;
             // 
             // xrTableCell21
             // 
@@ -540,7 +542,7 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrTableRow12.Cells.AddRange(new DevExpress.XtraReports.UI.XRTableCell[] {
             this.xrTableCell22});
             this.xrTableRow12.Name = "xrTableRow12";
-            this.xrTableRow12.Weight = 1.124998779296875D;
+            this.xrTableRow12.Weight = 0.99999909818838817D;
             // 
             // xrTableCell22
             // 
@@ -562,11 +564,11 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrRichText1.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
             new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Html", "[GenelOzet]")});
             this.xrRichText1.Font = new System.Drawing.Font("Arial", 9.75F);
-            this.xrRichText1.LocationFloat = new DevExpress.Utils.PointFloat(2.45832F, 0F);
+            this.xrRichText1.LocationFloat = new DevExpress.Utils.PointFloat(0F, 3.051758E-05F);
             this.xrRichText1.Name = "xrRichText1";
             this.xrRichText1.Padding = new DevExpress.XtraPrinting.PaddingInfo(2, 2, 0, 0, 100F);
             this.xrRichText1.SerializableRtfString = resources.GetString("xrRichText1.SerializableRtfString");
-            this.xrRichText1.SizeF = new System.Drawing.SizeF(764.0002F, 24.99997F);
+            this.xrRichText1.SizeF = new System.Drawing.SizeF(767.0002F, 24.99997F);
             this.xrRichText1.StylePriority.UseBorders = false;
             // 
             // ReportFooter
@@ -830,6 +832,18 @@ namespace TaekReport.KAEK.TibbiCihaz
             this.xrPageInfo2.StylePriority.UseFont = false;
             this.xrPageInfo2.TextFormatString = "{0} / {1}";
             // 
+            // xrTableCell23
+            // 
+            this.xrTableCell23.Borders = ((DevExpress.XtraPrinting.BorderSide)((((DevExpress.XtraPrinting.BorderSide.Left | DevExpress.XtraPrinting.BorderSide.Top) 
+            | DevExpress.XtraPrinting.BorderSide.Right) 
+            | DevExpress.XtraPrinting.BorderSide.Bottom)));
+            this.xrTableCell23.ExpressionBindings.AddRange(new DevExpress.XtraReports.UI.ExpressionBinding[] {
+            new DevExpress.XtraReports.UI.ExpressionBinding("BeforePrint", "Text", "[Telefon]")});
+            this.xrTableCell23.Multiline = true;
+            this.xrTableCell23.Name = "xrTableCell23";
+            this.xrTableCell23.StylePriority.UseBorders = false;
+            this.xrTableCell23.Weight = 1.6656254577636724D;
+            // 
             // rprUstBasvuruForm
             // 
             this.Bands.AddRange(new DevExpress.XtraReports.UI.Band[] {
@@ -928,5 +942,6 @@ namespace TaekReport.KAEK.TibbiCihaz
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell45;
         private DevExpress.XtraReports.UI.XRTableCell xrTableCell46;
         private DevExpress.XtraReports.UI.XRPageInfo xrPageInfo2;
+        private DevExpress.XtraReports.UI.XRTableCell xrTableCell23;
     }
 }
